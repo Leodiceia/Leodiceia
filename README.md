@@ -1,30 +1,12 @@
+# Leodiceia Hinchley
 
-👋 Hi, I’m Leodiceia Hinchley
+Founder, **Sentinelt LLC** (Miami, FL) — Cyber Vulnerability Intelligence for small and mid-sized organizations and MSPs.
 
+Sentinelt turns public authoritative data (NIST NVD, CISA KEV, FIRST EPSS) into prioritized, evidence-backed
+vulnerability intelligence: monthly Intelligence Briefs and client-specific Assessments.
 
-Data Scientist | Cybersecurity & Fraud Detection | AI for Risk Prevention
-Specializing in Deep Learning & Behavioral Analytics applied to cybersecurity, fraud prevention and anomaly detection.
+- **Engine (data foundation, public):** [sentinelt-intelligence-engine](https://github.com/Leodiceia/sentinelt-intelligence-engine)
+- **Sentinelt Cyber Intelligence Brief #001:** see the repository's Releases
+- Scoring, analytics and reporting layers are proprietary.
 
-🚀 Featured Projects
-
-🔹 Cybersecurity Deep Learning Model
-Detecting anomalies in user logins, geolocation, and time-based behaviors to prevent fraud and unauthorized access.
-
-🔹 Fire Risk Prediction Model
-Machine Learning & Time Series forecasting for wildfire risk levels. Supports government and environmental response planning.
-
-🔹 Bias-Aware AI Security (Research)
-Experimental project on reducing bias in anomaly detection systems. Ensures fair and trustworthy AI in cybersecurity.
-
-📊 Skills & Tools
-•	Machine Learning & Deep Learning: TensorFlow, Keras, Scikit-learn
-•	Data Analysis & Visualization: Python (Pandas, Matplotlib, Seaborn), R, Power BI
-•	Cybersecurity Focus: Anomaly Detection, Fraud Analytics, Threat Intelligence
-•	Other: Git, SQL, Cloud basics (AWS/GCP)
-
-📫 Connect with Me
-•	🔗 LinkedIn
-•	🌐 GitHub
-
-
-
+Background: data science, anomaly detection and fraud analytics. Python, SQL, R, TensorFlow/Keras, Scikit-learn.
